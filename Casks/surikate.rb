@@ -8,4 +8,8 @@ cask "surikate" do
   homepage "https://github.com/uusuri/Surikate"
 
   app "Surikate.app"
+
+  postflight do
+    system_command "/usr/bin/xattr", args: ["-dr", "com.apple.quarantine", "#{appdir}/Surikate.app"]
+  end
 end
