@@ -1,8 +1,8 @@
 cask "surikate" do
-  version "0.0.10"
-  sha256 "3514e29056867bb45b7621de51e3ab3e21472c0684a94af052ac276e91f5762d"
+  version "0.0.11"
+  sha256 "8dd38286f137fb1d94de012175f0413a6edb130f5e9ee4f37b757dd2066559a3"
 
-  url "https://github.com/uusuri/homebrew-lean/releases/download/v0.0.10/Surikate-0.0.10.zip"
+  url "https://github.com/uusuri/homebrew-lean/releases/download/v0.0.11/Surikate-0.0.11.zip"
   name "Surikate"
   desc "Quieter Firefox-based browser"
   homepage "https://github.com/uusuri/Surikate"
